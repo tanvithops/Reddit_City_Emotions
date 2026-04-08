@@ -1,0 +1,14 @@
+altair
+boto3
+kafka-python
+nltk
+numpy
+pandas
+pillow
+pyspark
+python-dotenv
+streamlit
+torch
+transformers
+wordcloud
+zstandard
